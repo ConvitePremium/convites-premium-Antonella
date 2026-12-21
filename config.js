@@ -31,7 +31,7 @@ window.CONFIG = {
   // mensagem: texto que já vem pré-preenchido quando a pessoa abre o WhatsApp.
   whatsapp: {
     numero: "5515991211189",
-    mensagem: "Olá! Confirmo minha presença no aniversário da Antonela."
+    mensagem: "Olá! Confirmo minha presença no aniversário da Antonella."
   },
 
   // ----- LOCALIZAÇÃO (BOTÃO MAPA) ----------------------------------------
