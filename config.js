@@ -78,8 +78,8 @@ window.CONFIG = {
   // mostrarTexto: true mostra “Voltar”; false deixa apenas a área clicável.
   // A posição pode ser alterada no editor ?editor=1.
   botoesVoltar: {
-    presentes: { mostrarTexto:false, posicao: {"left":23.329405451277957,"top":75.95340689772758,"width":52.715670552116606,"height":6.115061517589266} },
-    contagem: { mostrarTexto:false, posicao: {"left":25.169648562300324,"top":78.3699632498481,"width":49.444092576877,"height":5.194482130492143} }
+    presentes: { mostrarTexto:false, posicao: {"left":25.578588009185303,"top":75.03280720801304,"width":49.03513752995207,"height":6.805516772069077} },
+    contagem: { mostrarTexto:false, posicao: {"left":26.805437549920132,"top":75.83831245697492,"width":46.37699992511981,"height":6.115075235574014} }
   },
 
   // ----- POSIÇÃO DOS BOTÕES NA TELA PRINCIPAL ----------------------------
@@ -88,10 +88,10 @@ window.CONFIG = {
   //   left/top: canto superior esquerdo do botão
   //   width/height: tamanho do botão
     hotspots: {
-        confirm: { left:24.018382399960792, top:58.97005917736957, width:18.212249457907348, height:10.873886830532713 },
-        map: { left:57.053399371964275, top:58.97001946260029, width:19.701404730511126, height:10.479266285958417 },
-        gift: { left:23.316848030032105, top:72.42298097824303, width:19.771577975239616, height:10.829902638989868 },
-        countdown: { left:58.07726261669345, top:72.88327753078399, width:20.1805174221246, height:10.944975679686323 }
+        confirm: { left:25.24521634065568, top:49.41884754788985, width:19.030112751637382, height:10.18343541708863 },
+        map: { left:53.98632232024703, top:49.18867272611545, width:20.11035977743605, height:10.479266285958417 },
+        gift: { left:26.383956281829246, top:64.48280947753413, width:19.976047698682105, height:10.944971289931201 },
+        countdown: { left:53.987805747683865, top:64.25266339614124, width:20.1805174221246, height:10.944975679686323 }
   },
 
   // ----- CONTAGEM REGRESSIVA ---------------------------------------------
@@ -106,7 +106,7 @@ window.CONFIG = {
     textoFinal: "A festa começou!",
     corNumero: "#ffffff",
     corLegenda: "#ffffff",
-    posicao: { left:12.293879792332264, top:54.4441780741038, width:75.61661653853834, height:10.131182739623343 }
+    posicao: { left:15.565442167531947, top:48.69043824417872, width:67.84665784744409, height:9.325649505972569 }
   },
 
   // ----- MÚSICA DE FUNDO -------------------------------------------------
